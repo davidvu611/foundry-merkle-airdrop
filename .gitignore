@@ -1,0 +1,27 @@
+# Compiler files
+cache/
+out/
+
+# Library
+lib/
+node_modules/
+
+# Ignores development broadcast logs
+/broadcast
+.cache/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+.keystore
+
+# zksync
+
+zkout/
+signature.txt
+*.lock
+*.log
+
